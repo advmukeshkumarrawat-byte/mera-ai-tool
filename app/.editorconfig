@@ -1,0 +1,16 @@
+root = true
+
+[*]
+indent_style = space
+end_of_line = lf
+charset = utf-8
+trim_trailing_whitespace = trueIn the app folder, find all places where "Bolt" or "bolt.diy" is shown in the UI header, page title, and welcome screen, and replace it with "BUILDKARO AI".
+
++
+
+insert_final_newline = true
+max_line_length = 120
+indent_size = 2
+
+[*.md]
+trim_trailing_whitespace = false
